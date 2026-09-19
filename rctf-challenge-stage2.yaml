@@ -1,0 +1,23 @@
+# Stage 2 — set requirements/unlocks-after to Stage 1's challenge id
+# (field name varies by rCTF version: `requirements`, `unlocks_after`,
+# or set via the admin panel's "Requirements" dropdown on this challenge)
+name: pandoc-notes - the bot
+category: web
+description: |
+  Nice find. Here's where it actually lives:
+
+  https://YOUR_DEPLOY.vercel.app
+
+  The admin bot reviews notes left on the guestbook. Find a way to read
+  what only the bot can see.
+
+author: Akrist
+score: 150
+files: []
+tags:
+  - xss
+  - dom-xss
+  - cookie-theft
+requirements:
+  - pandoc-notes - the leak   # replace with stage1's actual challenge id/slug
+flag: "RCTF{stage2_xss_cookie_theft}"   # set in rCTF admin, never commit

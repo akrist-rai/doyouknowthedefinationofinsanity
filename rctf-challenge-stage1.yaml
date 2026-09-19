@@ -1,0 +1,16 @@
+# Stage 1 — import this first, note its challenge id for stage2's `requirements`
+name: pandoc-notes - the leak
+category: misc
+description: |
+  Someone on this team accidentally committed something they shouldn't
+  have. The current code is clean — but is the history?
+
+  https://github.com/REPLACE_WITH_YOUR_GITHUB/pandoc-notes
+
+author: Akrist
+score: 50
+files: []
+tags:
+  - osint
+  - git
+flag: "RCTF{stage1_check_your_history}"   # set in rCTF admin, never commit
