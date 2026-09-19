@@ -30,14 +30,14 @@
 </script>
 
 <main>
-  <h1>you know what insanity is?</h1>
+  <h1>do you know the definition of insanity ?</h1>
   <p class="quote">
     "insanity is doing the exact same fucking thing... over and over again,
     expecting... shit to change... that... is crazy."
     <span class="who">— Vaas Montenegro</span>
   </p>
 
-  <p class="prompt">so try something different. enter the flag:</p>
+  <p class="prompt"> enter the flag:</p>
 
   <input
     bind:value
@@ -54,10 +54,13 @@
     <span class="who">— Vaas, probably watching you paste the same payload again</span>
   </p>
 
+ <div >
+
   <p class="hint">
-    made by Akrist ·
-    <a href="https://github.com/REPLACE_WITH_YOUR_GITHUB">github.com/REPLACE_WITH_YOUR_GITHUB</a>
+    <a href="https://github.com/akrist-rai/doyouknowthedefinationofinsanity">github.com/akrist-rai/doyouknowthedefinationofinsanity</a>
   </p>
+  
+ </div>
 </main>
 
 <style>
@@ -89,6 +92,19 @@
     padding: 10px;
     font-family: inherit;
   }
+  .hint {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin-top: 10px;
+    background: #7a1f1f;
+    border: 1px solid #4a3d24;
+    color: #e8dfc8;
+    padding: 7px 16px;
+    cursor: pointer;
+    font-family: inherit;
+  }
   button {
     margin-top: 10px;
     background: #7a1f1f;
@@ -103,4 +119,5 @@
   .preview { margin-top: 1rem; border-top: 1px dashed #4a3d24; padding-top: 1rem; }
   .hint { color: #5c4f34; font-size: 0.8rem; margin-top: 3rem; }
   .hint a { color: #a08a5c; }
+
 </style>
